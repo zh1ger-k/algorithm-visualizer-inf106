@@ -1,51 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Sort Visual</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-    <header><strong>Sort<span> Visual</span></strong><small>Algorithm visualizer</small></header>
-    <main>
-        <aside>
-            <h2>Settings</h2><label>Algorithm<select id="algorithm">
-                    <optgroup label="Sorting">
-                        <option>Bubble Sort</option>
-                        <option>Selection Sort</option>
-                        <option>Insertion Sort</option>
-                        <option>Merge Sort</option>
-                        <option>Quick Sort</option>
-                        <option>Heap Sort</option>
-                    </optgroup>
-                    <optgroup label="Searching">
-                        <option>Linear Search</option>
-                        <option>Binary Search</option>
-                    </optgroup>
-                </select></label><label>Numbers<input id="numbers" value="42, 18, 65, 27, 50, 12, 35"></label><button
-                id="random">Random numbers</button><label id="targetLabel" hidden>Target<input id="target" type="number"
-                    value="27"></label><label>Speed<input id="speed" type="range" min="1" max="10"
-                    value="5"></label><button class="primary" id="start">Start</button>
-            <div class="buttons"><button id="pause">Pause</button><button id="step">Next step</button></div><button
-                id="reset">Reset</button>
-        </aside>
-        <section>
-            <div class="top">
-                <h1 id="heading">Bubble Sort</h1>
-                <div class="stats">
-                    <div>Comparisons<strong id="count">0</strong></div>
-                    <div>Steps<strong id="steps">0</strong></div>
-                </div>
-            </div>
-            <div id="chart"></div>
-            <div class="legend"><span>● Unsorted</span><span>● Comparing</span><span>● Finished / found</span></div>
-            <p id="status" role="status">Ready</p>
-        </section>
-    </main>
-    <script src="script.js"></script>
-</body>
-
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sort Visual</title><link rel="stylesheet" href="style.css"></head><body>
+<header><strong>Sort<span> Visual</span></strong><small>Algorithm visualizer</small></header>
+<main><aside><h2>Settings</h2><label>Algorithm<select id="algorithm"><optgroup label="Sorting"><option>Bubble Sort</option><option>Selection Sort</option><option>Insertion Sort</option><option>Merge Sort</option><option>Quick Sort</option><option>Heap Sort</option></optgroup><optgroup label="Searching"><option>Linear Search</option><option>Binary Search</option></optgroup></select></label><label>Numbers<input id="numbers" value="42, 18, 65, 27, 50, 12, 35"></label><button id="random">Random numbers</button><label id="targetLabel" hidden>Target<input id="target" type="number" value="27"></label><label>Speed<input id="speed" type="range" min="1" max="10" value="5"></label><button class="primary" id="start">Start</button><div class="buttons"><button id="pause">Pause</button><button id="step">Next step</button></div><button id="reset">Reset</button></aside>
+<section><div class="top"><h1 id="heading">Bubble Sort</h1><div class="stats"><div>Comparisons<strong id="count">0</strong></div><div>Steps<strong id="steps">0</strong></div></div></div><div id="chart"></div><div class="legend"><span>● Unsorted</span><span>● Comparing</span><span>● Finished / found</span></div><p id="status" role="status">Ready</p></section></main><script src="script.js"></script></body></html>
